@@ -1,0 +1,80 @@
+{
+ "prev_hash": "b678471ea3ce21edb2437d890038efe2310586bb3dbfcf083607c074b495b665",
+ "hash": "24d043d4b16df9a4f5430e94c94b0c9cebc01a9886c575f41ed0b92018b6838a",
+ "payload": {
+  "day": "2026-11-29",
+  "decision_block": 125377543,
+  "universe": 1134,
+  "frozen_utc": "2026-11-29T07:56:13.792136+00:00",
+  "evidence_status": "late_exploratory",
+  "rules": "docs/HUNTX-EDGE-PREREGISTRATION-2026-09-30.md A6 (sha256 chain in research/huntx_edge_prereg.sha256)",
+  "H3": [
+   {
+    "pool_id": "0xa3318d6ff46aa685b3dcee29cb09211d19a53b142fe503f8ff572258fd4c5aad",
+    "token": "0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
+    "score": 0.028127911086150544,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c",
+    "token": "0xfe09fb328be1c286b4f597ed34764b7472ae72c5",
+    "score": 0.014778481252799767,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x508ab5b7a7b447598017eba58530c2a2a5d647b8074a2dc85aa533dfbed4d543",
+    "token": "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
+    "score": 0.012492811917431342,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x71f9660f9535e3e81d720696a58ea80274da8b2c6eb7c3acb22611d977439a5c",
+    "token": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+    "score": 0.0003877770093353007,
+    "initializer": null
+   }
+  ],
+  "H8": [
+   {
+    "pool_id": "0xa3318d6ff46aa685b3dcee29cb09211d19a53b142fe503f8ff572258fd4c5aad",
+    "token": "0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
+    "score": 0.012450311990419087,
+    "initializer": null
+   }
+  ],
+  "SLP25": [
+   {
+    "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+    "token": "0xec262a75e413fafd0df80480274532c79d42da09",
+    "symbol": "MSTR",
+    "score": 0.013057217460371712
+   },
+   {
+    "pool_id": "0x1f2ad5a274a776d8e1408292bde1d92d8fa7b6444acf14ad60b9c3e4e5b66420",
+    "token": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
+    "symbol": "USO",
+    "score": 0.0037794869428311654
+   },
+   {
+    "pool_id": "0x5875d407a42965b0e768c8925cea290e06fa50603ef34fc99eb92a1050e6ae36",
+    "token": "0xc0d6457c16cc70d6790dd43521c899c87ce02f35",
+    "symbol": "META",
+    "score": 0.0019017050787896656
+   },
+   {
+    "pool_id": "0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907",
+    "token": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+    "symbol": "SPY",
+    "score": 0.00046455638147420046
+   }
+  ],
+  "gate_census": {
+   "G6": 1049,
+   "G7": 863,
+   "PASS": 53,
+   "G3": 40,
+   "G4": 2,
+   "G5": 20
+  }
+ }
+}
