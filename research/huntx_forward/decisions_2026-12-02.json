@@ -1,0 +1,110 @@
+{
+ "prev_hash": "04cbb600577b6f632fb2b3bb68eb54201c696472facadcb518e47806fbe171a0",
+ "hash": "a78d72061a0705653fa5ab9590fd05cfe106f77cbb93dd874d4ec55d1916e39b",
+ "payload": {
+  "day": "2026-12-02",
+  "decision_block": 127738736,
+  "universe": 1134,
+  "frozen_utc": "2026-12-02T22:00:11.541995+00:00",
+  "evidence_status": "late_exploratory",
+  "rules": "docs/HUNTX-EDGE-PREREGISTRATION-2026-09-30.md A6 (sha256 chain in research/huntx_edge_prereg.sha256)",
+  "H3": [
+   {
+    "pool_id": "0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf",
+    "token": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
+    "score": 0.02470163727527727,
+    "initializer": null
+   },
+   {
+    "pool_id": "0xfec7b1efe77aa60887986db5bcbfff39ca40b56d964bb8ce3d9dd0d9baaca4d4",
+    "token": "0x98096d17e191b3da1d5f99a6d7b3584351b11e18",
+    "score": 0.020768896768101036,
+    "initializer": null
+   },
+   {
+    "pool_id": "0xe9e93bd1fa0f05fcce035e0f4b456f7f8079e8da9a3dceefb0cc89607dfdaa6a",
+    "token": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
+    "score": 0.019669214817635162,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+    "token": "0xec262a75e413fafd0df80480274532c79d42da09",
+    "score": 0.004329516146069798,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x77f0e97f94b742b7c2046efb6675eb9583a31b36316c8b7b070d0d04f11aa7b2",
+    "token": "0x5ab3d4c385b400f3abb49e80de2faf6a88a7b691",
+    "score": 0.001719771027381303,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x71f9660f9535e3e81d720696a58ea80274da8b2c6eb7c3acb22611d977439a5c",
+    "token": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+    "score": 0.000381085107232212,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x2707cb88a6a40fa0f948f58958051ba097d6f6a3cf7f87929bd68ccc5becea24",
+    "token": "0xb90a19ff0af67f7779aff50a882a9cff42446400",
+    "score": 0.0002164189543329498,
+    "initializer": null
+   }
+  ],
+  "H8": [
+   {
+    "pool_id": "0x77f0e97f94b742b7c2046efb6675eb9583a31b36316c8b7b070d0d04f11aa7b2",
+    "token": "0x5ab3d4c385b400f3abb49e80de2faf6a88a7b691",
+    "score": 0.007144670072269386,
+    "initializer": null
+   }
+  ],
+  "SLP25": [
+   {
+    "pool_id": "0x2707cb88a6a40fa0f948f58958051ba097d6f6a3cf7f87929bd68ccc5becea24",
+    "token": "0xb90a19ff0af67f7779aff50a882a9cff42446400",
+    "symbol": "SNDK",
+    "score": 0.024352422929093846
+   },
+   {
+    "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+    "token": "0xec262a75e413fafd0df80480274532c79d42da09",
+    "symbol": "MSTR",
+    "score": 0.018954129777964648
+   },
+   {
+    "pool_id": "0x3bb34a44f1b2b5f32c034c38a53065a521a47b199700fa9bd19d60985ff24bf1",
+    "token": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+    "symbol": "NVDA",
+    "score": 0.00704996367789689
+   },
+   {
+    "pool_id": "0xde9f85fdd9e05a943a52f2c69ffafe3064a3287df03d02c9b431bc92d4781274",
+    "token": "0x86923f96303d656e4aa86d9d42d1e57ad2023fdc",
+    "symbol": "AMD",
+    "score": 0.005220379443996489
+   },
+   {
+    "pool_id": "0x1f2ad5a274a776d8e1408292bde1d92d8fa7b6444acf14ad60b9c3e4e5b66420",
+    "token": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
+    "symbol": "USO",
+    "score": 0.002812305595521393
+   },
+   {
+    "pool_id": "0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907",
+    "token": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+    "symbol": "SPY",
+    "score": 0.0006683257771088746
+   }
+  ],
+  "gate_census": {
+   "G6": 1013,
+   "G7": 850,
+   "PASS": 73,
+   "G3": 42,
+   "G5": 27,
+   "G4": 1
+  }
+ }
+}
