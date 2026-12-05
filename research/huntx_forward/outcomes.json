@@ -25381,5 +25381,183 @@
   "gas_usd": 0.05,
   "rebands": 0,
   "token_ret": 0.012807456218151048
+ },
+ "H3|2026-12-02|0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf": {
+  "hyp": "H3",
+  "day": "2026-12-02",
+  "pool_id": "0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf",
+  "token": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": -20.146871063122077,
+  "status": "ok",
+  "net_usd": -20.146871063122077,
+  "vs_hold_usd": -20.146871063122077,
+  "hold_net_usd": 0.0,
+  "fees_usd": 1.6657922197677801,
+  "cal": [
+   0.9999913252629897,
+   0.9998782479672375
+  ],
+  "token_ret": -0.29522128172265427,
+  "in_range_exit": false
+ },
+ "H3|2026-12-02|0xfec7b1efe77aa60887986db5bcbfff39ca40b56d964bb8ce3d9dd0d9baaca4d4": {
+  "hyp": "H3",
+  "day": "2026-12-02",
+  "pool_id": "0xfec7b1efe77aa60887986db5bcbfff39ca40b56d964bb8ce3d9dd0d9baaca4d4",
+  "token": "0x98096d17e191b3da1d5f99a6d7b3584351b11e18",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": -40.4874428474998,
+  "status": "ok",
+  "net_usd": -40.4874428474998,
+  "vs_hold_usd": -40.4874428474998,
+  "hold_net_usd": 0.0,
+  "fees_usd": 3.3640544685602776,
+  "cal": [
+   0.9649862971601156,
+   1.0397963044745526
+  ],
+  "token_ret": -0.4644337261799887,
+  "in_range_exit": false
+ },
+ "H3|2026-12-02|0xe9e93bd1fa0f05fcce035e0f4b456f7f8079e8da9a3dceefb0cc89607dfdaa6a": {
+  "hyp": "H3",
+  "day": "2026-12-02",
+  "pool_id": "0xe9e93bd1fa0f05fcce035e0f4b456f7f8079e8da9a3dceefb0cc89607dfdaa6a",
+  "token": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": -35.56587343770183,
+  "status": "ok",
+  "net_usd": -35.56587343770183,
+  "vs_hold_usd": -35.56587343770183,
+  "hold_net_usd": 0.0,
+  "fees_usd": 3.817351065030724,
+  "cal": [
+   1.0179855115640024,
+   0.965155832253416
+  ],
+  "token_ret": -0.4090470404473978,
+  "in_range_exit": false
+ },
+ "H3|2026-12-02|0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe": {
+  "hyp": "H3",
+  "day": "2026-12-02",
+  "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+  "token": "0xec262a75e413fafd0df80480274532c79d42da09",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": -20.324642062586367,
+  "status": "ok",
+  "net_usd": -20.324642062586367,
+  "vs_hold_usd": -20.324642062586367,
+  "hold_net_usd": 0.0,
+  "fees_usd": 0.5868996082115937,
+  "cal": [
+   1.019724033728028,
+   0.9952930317291427
+  ],
+  "token_ret": -0.2516452866261556,
+  "in_range_exit": false
+ },
+ "H3|2026-12-02|0x77f0e97f94b742b7c2046efb6675eb9583a31b36316c8b7b070d0d04f11aa7b2": {
+  "hyp": "H3",
+  "day": "2026-12-02",
+  "pool_id": "0x77f0e97f94b742b7c2046efb6675eb9583a31b36316c8b7b070d0d04f11aa7b2",
+  "token": "0x5ab3d4c385b400f3abb49e80de2faf6a88a7b691",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": -17.144901252706035,
+  "status": "ok",
+  "net_usd": -17.144901252706035,
+  "vs_hold_usd": -17.144901252706035,
+  "hold_net_usd": 0.0,
+  "fees_usd": 4.376010793662727,
+  "cal": [
+   0.999951725789314,
+   1.0000136311998173
+  ],
+  "token_ret": -0.25497709069884533,
+  "in_range_exit": false
+ },
+ "H3|2026-12-02|0x71f9660f9535e3e81d720696a58ea80274da8b2c6eb7c3acb22611d977439a5c": {
+  "hyp": "H3",
+  "day": "2026-12-02",
+  "pool_id": "0x71f9660f9535e3e81d720696a58ea80274da8b2c6eb7c3acb22611d977439a5c",
+  "token": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 1.3470709368581173,
+  "status": "ok",
+  "net_usd": 1.3470709368581173,
+  "vs_hold_usd": 1.3470709368581173,
+  "hold_net_usd": 0.0,
+  "fees_usd": 1.4594797667298676,
+  "cal": [
+   0.9983618769610817,
+   1.0008098205395222
+  ],
+  "token_ret": 0.012214536299232526,
+  "in_range_exit": false
+ },
+ "H3|2026-12-02|0x2707cb88a6a40fa0f948f58958051ba097d6f6a3cf7f87929bd68ccc5becea24": {
+  "hyp": "H3",
+  "day": "2026-12-02",
+  "pool_id": "0x2707cb88a6a40fa0f948f58958051ba097d6f6a3cf7f87929bd68ccc5becea24",
+  "token": "0xb90a19ff0af67f7779aff50a882a9cff42446400",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 0.9986912329547107,
+  "status": "ok",
+  "net_usd": 0.9986912329547107,
+  "vs_hold_usd": 0.9986912329547107,
+  "hold_net_usd": 0.0,
+  "fees_usd": 1.1170784697766298,
+  "cal": [
+   1.0014324018437615,
+   0.996930207574221
+  ],
+  "token_ret": 0.07825559821200478,
+  "in_range_exit": false
+ },
+ "SLP25|2026-11-30|0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe": {
+  "hyp": "SLP25",
+  "day": "2026-11-30",
+  "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+  "token": "MSTR",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": -18.919660854256946,
+  "status": "ok",
+  "net_usd": -18.919660854256946,
+  "vs_hold_usd": -7.145909181915627,
+  "fees_usd": 4.335503378287358,
+  "gas_usd": 0.05,
+  "rebands": 0,
+  "token_ret": -0.23410716365697948
+ },
+ "SLP25|2026-11-30|0x1f2ad5a274a776d8e1408292bde1d92d8fa7b6444acf14ad60b9c3e4e5b66420": {
+  "hyp": "SLP25",
+  "day": "2026-11-30",
+  "pool_id": "0x1f2ad5a274a776d8e1408292bde1d92d8fa7b6444acf14ad60b9c3e4e5b66420",
+  "token": "USO",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 1.47489887043389,
+  "status": "ok",
+  "net_usd": 1.47489887043389,
+  "vs_hold_usd": 1.611562863024659,
+  "fees_usd": 1.6337204249279047,
+  "gas_usd": 0.05,
+  "rebands": 0,
+  "token_ret": 0.0010349372623070785
+ },
+ "SLP25|2026-11-30|0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907": {
+  "hyp": "SLP25",
+  "day": "2026-11-30",
+  "pool_id": "0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907",
+  "token": "SPY",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": -0.295302365789027,
+  "status": "ok",
+  "net_usd": -0.295302365789027,
+  "vs_hold_usd": 0.31260861576996035,
+  "fees_usd": 0.45895693532543397,
+  "gas_usd": 0.05,
+  "rebands": 0,
+  "token_ret": -0.010352211008225143
  }
 }
