@@ -1,9 +1,9 @@
 {
- "updated_utc": "2026-12-19T05:42:30.658988+00:00",
+ "updated_utc": "2026-12-20T05:36:39.902808+00:00",
  "H3": {
   "scored_decision_days": 0,
   "positions": 0,
-  "exploratory_positions_excluded": 364,
+  "exploratory_positions_excluded": 367,
   "mean_net_per_100": null,
   "day_cluster_90": null,
   "tokens": 0,
@@ -19,7 +19,7 @@
  "H8": {
   "scored_decision_days": 0,
   "positions": 0,
-  "exploratory_positions_excluded": 150,
+  "exploratory_positions_excluded": 151,
   "mean_net_per_100": null,
   "day_cluster_90": null,
   "tokens": 0,
@@ -35,7 +35,7 @@
  "SLP25": {
   "scored_decision_days": 0,
   "positions": 0,
-  "exploratory_positions_excluded": 1347,
+  "exploratory_positions_excluded": 1350,
   "mean_net_per_100": null,
   "day_cluster_90": null,
   "tokens": 0,
@@ -51,39 +51,39 @@
  },
  "SLP10K8_book": {
   "evidence_status": "late_exploratory",
-  "book_exit_value": 98.6922,
-  "skew_book_exit_value": 99.168,
+  "book_exit_value": 98.6785,
+  "skew_book_exit_value": 99.1543,
   "skew_per_sleeve": [
-   -15.186,
-   -8.005,
-   -16.827,
-   -12.259,
-   -13.176,
-   -27.1,
-   -13.931,
-   5.652
+   -15.224,
+   -8.017,
+   -16.863,
+   -12.037,
+   -13.214,
+   -27.137,
+   -13.969,
+   5.615
   ],
-  "hold_stocks_value": 100.8858,
+  "hold_stocks_value": 101.6837,
   "hold_usdg": 200.0,
   "per_sleeve": [
-   -15.246,
-   -8.005,
-   -16.829,
-   -12.259,
-   -13.336,
-   -27.125,
-   -13.926,
-   5.419
+   -15.283,
+   -8.017,
+   -16.865,
+   -12.037,
+   -13.374,
+   -27.163,
+   -13.964,
+   5.381
   ],
   "rebands": [
-   45,
-   38,
-   36,
-   48,
-   41,
    46,
+   38,
    37,
-   26
+   49,
+   42,
+   47,
+   38,
+   27
   ]
  },
  "cohorts_A25_A26": {

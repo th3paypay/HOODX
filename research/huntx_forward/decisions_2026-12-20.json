@@ -1,0 +1,86 @@
+{
+ "prev_hash": "d33dbef8eb59c0c31471bf7bbad7af4fd7d303e0a253ab80d786f092cbb66f3a",
+ "hash": "2b8019e796df64dabbbb386be1008e872b545087d24500ae7a03162fc97114f0",
+ "payload": {
+  "day": "2026-12-20",
+  "decision_block": 142248934,
+  "universe": 1136,
+  "frozen_utc": "2026-12-20T05:36:37.188201+00:00",
+  "evidence_status": "late_exploratory",
+  "rules": "docs/HUNTX-EDGE-PREREGISTRATION-2026-09-30.md A6 (sha256 chain in research/huntx_edge_prereg.sha256)",
+  "H3": [
+   {
+    "pool_id": "0x9be7ab27227e115085b0949a819a73f6963ddc6da0c6204d37757c24297706e8",
+    "token": "0xedbf91223639800bcd5756815caf908df3b890be",
+    "score": 0.04584585106175769,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c",
+    "token": "0xfe09fb328be1c286b4f597ed34764b7472ae72c5",
+    "score": 0.04128045787484813,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x0aa0a74e4e1af3a4e57b6c6908fec79dd8caa4c1bef7ab75b1182452f5486d74",
+    "token": "0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f",
+    "score": 0.014695139543212318,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
+    "token": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+    "score": 0.005049482544410859,
+    "initializer": null
+   }
+  ],
+  "H8": [
+   {
+    "pool_id": "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
+    "token": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+    "score": 0.006045676955172729,
+    "initializer": null
+   }
+  ],
+  "SLP25": [
+   {
+    "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+    "token": "0xec262a75e413fafd0df80480274532c79d42da09",
+    "symbol": "MSTR",
+    "score": 0.006733986698566553
+   },
+   {
+    "pool_id": "0x1f2ad5a274a776d8e1408292bde1d92d8fa7b6444acf14ad60b9c3e4e5b66420",
+    "token": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
+    "symbol": "USO",
+    "score": 0.002326620499293999
+   },
+   {
+    "pool_id": "0xfe2a80bb5618fd14984b92ca6d45bf5ba67443ddb1435e28b2e48df2fc1526cd",
+    "token": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+    "symbol": "SPY",
+    "score": 0.0009635767695554015
+   },
+   {
+    "pool_id": "0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907",
+    "token": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+    "symbol": "SPY",
+    "score": 0.0004979599878700511
+   },
+   {
+    "pool_id": "0xfbc47e0b533fb83e4de65c4a192d85395da62c78fe20365aa237cc25445e610e",
+    "token": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+    "symbol": "SPCX",
+    "score": 0.0004316191333845641
+   }
+  ],
+  "gate_census": {
+   "G6": 1042,
+   "G7": 872,
+   "PASS": 57,
+   "G3": 41,
+   "G5": 26,
+   "G4": 1
+  }
+ }
+}
