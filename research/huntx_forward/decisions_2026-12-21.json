@@ -1,0 +1,56 @@
+{
+ "prev_hash": "2b8019e796df64dabbbb386be1008e872b545087d24500ae7a03162fc97114f0",
+ "hash": "a47ed1cda43ccf50889c89dbce54bab976396d645ad2b9e644d565b9b853d9f8",
+ "payload": {
+  "day": "2026-12-21",
+  "decision_block": 142945421,
+  "universe": 1136,
+  "frozen_utc": "2026-12-21T06:14:06.287147+00:00",
+  "evidence_status": "late_exploratory",
+  "rules": "docs/HUNTX-EDGE-PREREGISTRATION-2026-09-30.md A6 (sha256 chain in research/huntx_edge_prereg.sha256)",
+  "H3": [
+   {
+    "pool_id": "0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c",
+    "token": "0xfe09fb328be1c286b4f597ed34764b7472ae72c5",
+    "score": 0.07750489529999027,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
+    "token": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+    "score": 0.011482796052161248,
+    "initializer": null
+   }
+  ],
+  "H8": [
+   {
+    "pool_id": "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
+    "token": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+    "score": 0.006865842990036737,
+    "initializer": null
+   }
+  ],
+  "SLP25": [
+   {
+    "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+    "token": "0xec262a75e413fafd0df80480274532c79d42da09",
+    "symbol": "MSTR",
+    "score": 0.008467371455815111
+   },
+   {
+    "pool_id": "0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907",
+    "token": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+    "symbol": "SPY",
+    "score": 0.0003740745839609159
+   }
+  ],
+  "gate_census": {
+   "G6": 1050,
+   "G7": 890,
+   "PASS": 51,
+   "G5": 26,
+   "G3": 35,
+   "G4": 2
+  }
+ }
+}

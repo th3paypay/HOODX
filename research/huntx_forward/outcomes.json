@@ -29788,5 +29788,130 @@
   "gas_usd": 0.05,
   "rebands": 0,
   "token_ret": 0.04314071547457066
+ },
+ "H3|2026-12-18|0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c": {
+  "hyp": "H3",
+  "day": "2026-12-18",
+  "pool_id": "0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c",
+  "token": "0xfe09fb328be1c286b4f597ed34764b7472ae72c5",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 0.8970789581877738,
+  "status": "ok",
+  "net_usd": 0.8970789581877738,
+  "vs_hold_usd": 0.8970789581877738,
+  "hold_net_usd": 0.0,
+  "fees_usd": 1.0225422184364241,
+  "cal": [
+   0.9398258460478961,
+   1.0682630998802318
+  ],
+  "token_ret": 0.045968287814689424,
+  "in_range_exit": false
+ },
+ "H3|2026-12-18|0x0aa0a74e4e1af3a4e57b6c6908fec79dd8caa4c1bef7ab75b1182452f5486d74": {
+  "hyp": "H3",
+  "day": "2026-12-18",
+  "pool_id": "0x0aa0a74e4e1af3a4e57b6c6908fec79dd8caa4c1bef7ab75b1182452f5486d74",
+  "token": "0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 2.766685069598191,
+  "status": "ok",
+  "net_usd": 2.766685069598191,
+  "vs_hold_usd": 2.766685069598191,
+  "hold_net_usd": 0.0,
+  "fees_usd": 3.345424774456669,
+  "cal": [
+   0.9998765307158299,
+   1.000056344873936
+  ],
+  "token_ret": -0.03621111511035757,
+  "in_range_exit": true
+ },
+ "H3|2026-12-18|0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a": {
+  "hyp": "H3",
+  "day": "2026-12-18",
+  "pool_id": "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
+  "token": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 0.006938831928148865,
+  "status": "ok",
+  "net_usd": 0.006938831928148865,
+  "vs_hold_usd": 0.006938831928148865,
+  "hold_net_usd": 0.0,
+  "fees_usd": 0.12926644867644005,
+  "cal": [
+   0.9995868015907866,
+   0.9971824371353388
+  ],
+  "token_ret": 0.11230676561029007,
+  "in_range_exit": false
+ },
+ "H3|2026-12-18|0xacea8920877840033f0275c37f9b61550b5326917e948bcf8339714d96f9521a": {
+  "hyp": "H3",
+  "day": "2026-12-18",
+  "pool_id": "0xacea8920877840033f0275c37f9b61550b5326917e948bcf8339714d96f9521a",
+  "token": "0x6245e67affa44a23077f0ea7f981a8dc743a0c47",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 0.9445247586399512,
+  "status": "ok",
+  "net_usd": 0.9445247586399512,
+  "vs_hold_usd": 0.9445247586399512,
+  "hold_net_usd": 0.0,
+  "fees_usd": 1.5660664787103638,
+  "cal": [
+   0.9999949548990451,
+   1.0000217178023696
+  ],
+  "token_ret": -0.03946610406397111,
+  "in_range_exit": true
+ },
+ "H3|2026-12-18|0x541942afd092e6c18ccd56bb3d9205f80a2adce77edf260c464c5f9919f37168": {
+  "hyp": "H3",
+  "day": "2026-12-18",
+  "pool_id": "0x541942afd092e6c18ccd56bb3d9205f80a2adce77edf260c464c5f9919f37168",
+  "token": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 1.19761306699862,
+  "status": "ok",
+  "net_usd": 1.19761306699862,
+  "vs_hold_usd": 1.19761306699862,
+  "hold_net_usd": 0.0,
+  "fees_usd": 1.7926746330065007,
+  "cal": [
+   1.0011591795063353,
+   0.9992936571555501
+  ],
+  "token_ret": -0.0346383478562996,
+  "in_range_exit": true
+ },
+ "SLP25|2026-12-16|0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe": {
+  "hyp": "SLP25",
+  "day": "2026-12-16",
+  "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+  "token": "MSTR",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 3.8365446130275274,
+  "status": "ok",
+  "net_usd": 3.8365446130275274,
+  "vs_hold_usd": -0.45660099176309643,
+  "fees_usd": 3.416012349296254,
+  "gas_usd": 0.05,
+  "rebands": 0,
+  "token_ret": 0.09586626129927378
+ },
+ "SLP25|2026-12-16|0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907": {
+  "hyp": "SLP25",
+  "day": "2026-12-16",
+  "pool_id": "0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907",
+  "token": "SPY",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 0.6842798581498784,
+  "status": "ok",
+  "net_usd": 0.6842798581498784,
+  "vs_hold_usd": -2.279533812643024,
+  "fees_usd": 0.1489118474393062,
+  "gas_usd": 0.05,
+  "rebands": 0,
+  "token_ret": 0.06160784417354659
  }
 }
