@@ -1,0 +1,68 @@
+{
+ "prev_hash": "a47ed1cda43ccf50889c89dbce54bab976396d645ad2b9e644d565b9b853d9f8",
+ "hash": "312c8f7a48677025a900a3a9928d8ba02917b9f787e3a161940a4fbce66d1024",
+ "payload": {
+  "day": "2026-12-22",
+  "decision_block": 143704427,
+  "universe": 1136,
+  "frozen_utc": "2026-12-22T07:01:04.032707+00:00",
+  "evidence_status": "late_exploratory",
+  "rules": "docs/HUNTX-EDGE-PREREGISTRATION-2026-09-30.md A6 (sha256 chain in research/huntx_edge_prereg.sha256)",
+  "H3": [
+   {
+    "pool_id": "0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c",
+    "token": "0xfe09fb328be1c286b4f597ed34764b7472ae72c5",
+    "score": 0.07561644083531878,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x7aebd80541bfaaf23dbb6e99ce13d4d31c1a84c91414f971eadbff7db5f85995",
+    "token": "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
+    "score": 0.043619242557845626,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x0ff2e264ba5a85052e0ba970365fbce49a7bf426c78ee15fefc51077cd377355",
+    "token": "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
+    "score": 0.02858300503263078,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x508ab5b7a7b447598017eba58530c2a2a5d647b8074a2dc85aa533dfbed4d543",
+    "token": "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
+    "score": 0.026047560999488007,
+    "initializer": null
+   }
+  ],
+  "H8": [
+   {
+    "pool_id": "0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c",
+    "token": "0xfe09fb328be1c286b4f597ed34764b7472ae72c5",
+    "score": 0.013307980491151141,
+    "initializer": null
+   }
+  ],
+  "SLP25": [
+   {
+    "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+    "token": "0xec262a75e413fafd0df80480274532c79d42da09",
+    "symbol": "MSTR",
+    "score": 0.006966141734945258
+   },
+   {
+    "pool_id": "0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907",
+    "token": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+    "symbol": "SPY",
+    "score": 0.0002656441523850648
+   }
+  ],
+  "gate_census": {
+   "G6": 1048,
+   "G7": 904,
+   "PASS": 52,
+   "G3": 36,
+   "G5": 26,
+   "G4": 2
+  }
+ }
+}
