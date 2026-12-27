@@ -31387,5 +31387,71 @@
   "gas_usd": 0.05,
   "rebands": 0,
   "token_ret": 0.013170398647937231
+ },
+ "H8|2026-12-22|0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c": {
+  "hyp": "H8",
+  "day": "2026-12-22",
+  "pool_id": "0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c",
+  "token": "0xfe09fb328be1c286b4f597ed34764b7472ae72c5",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 5.292233198421769,
+  "status": "ok",
+  "net_exec_usd": 5.292233198421769,
+  "net_mid_usd": 5.476941379145117,
+  "fees_usd": 4.605530188962577,
+  "gas_usd": 1.08,
+  "reranges": 0,
+  "degenerate_exit": false,
+  "rerange_cost_usd": 0.0,
+  "token_ret": 0.05726990401877119
+ },
+ "H3|2026-12-24|0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c": {
+  "hyp": "H3",
+  "day": "2026-12-24",
+  "pool_id": "0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c",
+  "token": "0xfe09fb328be1c286b4f597ed34764b7472ae72c5",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 2.09578647024633,
+  "status": "ok",
+  "net_usd": 2.09578647024633,
+  "vs_hold_usd": 2.09578647024633,
+  "hold_net_usd": 0.0,
+  "fees_usd": 2.2292361911619745,
+  "cal": [
+   0.9608154427936653,
+   0.7894295737557443
+  ],
+  "token_ret": 0.03713493460472894,
+  "in_range_exit": false
+ },
+ "SLP25|2026-12-22|0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe": {
+  "hyp": "SLP25",
+  "day": "2026-12-22",
+  "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+  "token": "MSTR",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 3.5864601283424378,
+  "status": "ok",
+  "net_usd": 3.5864601283424378,
+  "vs_hold_usd": -2.0172834798134573,
+  "fees_usd": 3.115938336614806,
+  "gas_usd": 0.05,
+  "rebands": 0,
+  "token_ret": 0.11827784592548118
+ },
+ "SLP25|2026-12-22|0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907": {
+  "hyp": "SLP25",
+  "day": "2026-12-22",
+  "pool_id": "0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907",
+  "token": "SPY",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 0.35232759718779505,
+  "status": "ok",
+  "net_usd": 0.35232759718779505,
+  "vs_hold_usd": 0.04453011987428113,
+  "fees_usd": 0.12275570738346137,
+  "gas_usd": 0.05,
+  "rebands": 0,
+  "token_ret": 0.007933500523968906
  }
 }

@@ -1,0 +1,74 @@
+{
+ "prev_hash": "5b2d4dbbccb0a5a18de208706dd00d24b53c86ac6b0567f0fc14e315d7ca4732",
+ "hash": "9141dfcff168537fdb2d40da756c1ccfed3dde824027f4255b7fc5f20b57e195",
+ "payload": {
+  "day": "2026-12-27",
+  "decision_block": 147357038,
+  "universe": 1136,
+  "frozen_utc": "2026-12-27T06:28:36.718982+00:00",
+  "evidence_status": "late_exploratory",
+  "rules": "docs/HUNTX-EDGE-PREREGISTRATION-2026-09-30.md A6 (sha256 chain in research/huntx_edge_prereg.sha256)",
+  "H3": [
+   {
+    "pool_id": "0xac9e954695a0297f761822e248a3f8c2fd3834e79f2351fd987b565e78457dba",
+    "token": "0x8db244f6bf052571f4e0c6065b700e714092d4b6",
+    "score": 0.029461186511764346,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x1e897da34d22953c916133d7846665bd7b269d782b8f2dfc5d29c62d31237356",
+    "token": "0x8db244f6bf052571f4e0c6065b700e714092d4b6",
+    "score": 0.017325380983632094,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x54f7883914619af9105355bf83ed678bcf9f63560218ac61c9963b9503d0ba32",
+    "token": "0x0000000000000000000000000000000000000000",
+    "score": 0.0029371500579037906,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x84bd4e2d8be11aeb0afc1195b38f587b61e90068548f1063fdbe448fb8cad0b6",
+    "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+    "score": 0.0006700727878786268,
+    "initializer": null
+   },
+   {
+    "pool_id": "0x7fb39eb653999feb9f0d3b1410848911383dfc681f3585229df4aa5b560bf0ba",
+    "token": "0x32ac8c1d7672667d5ebdea22935f7b06fc8d496f",
+    "score": 0.0001119127151402474,
+    "initializer": null
+   }
+  ],
+  "H8": [
+   {
+    "pool_id": "0x1e897da34d22953c916133d7846665bd7b269d782b8f2dfc5d29c62d31237356",
+    "token": "0x8db244f6bf052571f4e0c6065b700e714092d4b6",
+    "score": 0.009452324674011062,
+    "initializer": null
+   },
+   {
+    "pool_id": "0xac9e954695a0297f761822e248a3f8c2fd3834e79f2351fd987b565e78457dba",
+    "token": "0x8db244f6bf052571f4e0c6065b700e714092d4b6",
+    "score": 0.006014643972256464,
+    "initializer": null
+   }
+  ],
+  "SLP25": [
+   {
+    "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+    "token": "0xec262a75e413fafd0df80480274532c79d42da09",
+    "symbol": "MSTR",
+    "score": 0.005875470896239594
+   }
+  ],
+  "gate_census": {
+   "G6": 1069,
+   "G7": 927,
+   "PASS": 46,
+   "G3": 31,
+   "G5": 13,
+   "G4": 2
+  }
+ }
+}
