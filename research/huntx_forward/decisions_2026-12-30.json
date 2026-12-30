@@ -1,0 +1,42 @@
+{
+ "prev_hash": "8a5f36e5e52d065d5b564800f00be40bb654d36614933741ad29c60ce318b5e6",
+ "hash": "4b34cb12f43f4e68b46cec7e5b2f2a48ae7a5a9236cc9b4ccb57cc71b36fbee6",
+ "payload": {
+  "day": "2026-12-30",
+  "decision_block": 149418959,
+  "universe": 1136,
+  "frozen_utc": "2026-12-30T07:12:01.049434+00:00",
+  "evidence_status": "late_exploratory",
+  "rules": "docs/HUNTX-EDGE-PREREGISTRATION-2026-09-30.md A6 (sha256 chain in research/huntx_edge_prereg.sha256)",
+  "H3": [],
+  "H8": [],
+  "SLP25": [
+   {
+    "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+    "token": "0xec262a75e413fafd0df80480274532c79d42da09",
+    "symbol": "MSTR",
+    "score": 0.006727822278159438
+   },
+   {
+    "pool_id": "0xc58bb68060bcb7b3ea0f6d4a4afef1e57f628722e808db12afb6d1733552872f",
+    "token": "0xc0d6457c16cc70d6790dd43521c899c87ce02f35",
+    "symbol": "META",
+    "score": 0.000970311567119663
+   },
+   {
+    "pool_id": "0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907",
+    "token": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+    "symbol": "SPY",
+    "score": 0.00025774846228681324
+   }
+  ],
+  "gate_census": {
+   "G6": 1055,
+   "G7": 921,
+   "PASS": 51,
+   "G3": 34,
+   "G5": 15,
+   "G4": 3
+  }
+ }
+}
