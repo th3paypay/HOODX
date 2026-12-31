@@ -32133,5 +32133,183 @@
   "gas_usd": 0.05,
   "rebands": 0,
   "token_ret": -0.004888128296426042
+ },
+ "H3|2026-12-28|0xac9e954695a0297f761822e248a3f8c2fd3834e79f2351fd987b565e78457dba": {
+  "hyp": "H3",
+  "day": "2026-12-28",
+  "pool_id": "0xac9e954695a0297f761822e248a3f8c2fd3834e79f2351fd987b565e78457dba",
+  "token": "0x8db244f6bf052571f4e0c6065b700e714092d4b6",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 4.8584154138870534,
+  "status": "ok",
+  "net_usd": 4.8584154138870534,
+  "vs_hold_usd": 4.8584154138870534,
+  "hold_net_usd": 0.0,
+  "fees_usd": 6.873194471084804,
+  "cal": [
+   1.035074044910017,
+   0.975099183461468
+  ],
+  "token_ret": -0.05975797059422239,
+  "in_range_exit": true
+ },
+ "H3|2026-12-28|0x59de14b62a322e317e753fa23a23b72db0b8c4b593649e69ebcef09c456e2718": {
+  "hyp": "H3",
+  "day": "2026-12-28",
+  "pool_id": "0x59de14b62a322e317e753fa23a23b72db0b8c4b593649e69ebcef09c456e2718",
+  "token": "0xf51fb54de60f6e16252e852a5ed0e60b8307606a",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": -7.7824598496079895,
+  "status": "ok",
+  "net_usd": -7.7824598496079895,
+  "vs_hold_usd": -7.7824598496079895,
+  "hold_net_usd": 0.0,
+  "fees_usd": 2.1050164133896736,
+  "cal": [
+   1.0137920239116913,
+   0.9204417692291452
+  ],
+  "token_ret": -0.12193972979598122,
+  "in_range_exit": false
+ },
+ "H3|2026-12-28|0x54f7883914619af9105355bf83ed678bcf9f63560218ac61c9963b9503d0ba32": {
+  "hyp": "H3",
+  "day": "2026-12-28",
+  "pool_id": "0x54f7883914619af9105355bf83ed678bcf9f63560218ac61c9963b9503d0ba32",
+  "token": "0x0000000000000000000000000000000000000000",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 0.3751513144338429,
+  "status": "ok",
+  "net_usd": 0.3751513144338429,
+  "vs_hold_usd": 0.3751513144338429,
+  "hold_net_usd": 0.0,
+  "fees_usd": 0.501723604873871,
+  "cal": [
+   0.9999330288629262,
+   1.00011979981432
+  ],
+  "token_ret": 0.01085647529283773,
+  "in_range_exit": false
+ },
+ "H3|2026-12-28|0x84bd4e2d8be11aeb0afc1195b38f587b61e90068548f1063fdbe448fb8cad0b6": {
+  "hyp": "H3",
+  "day": "2026-12-28",
+  "pool_id": "0x84bd4e2d8be11aeb0afc1195b38f587b61e90068548f1063fdbe448fb8cad0b6",
+  "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 0.3075132120040357,
+  "status": "ok",
+  "net_usd": 0.3075132120040357,
+  "vs_hold_usd": 0.3075132120040357,
+  "hold_net_usd": 0.0,
+  "fees_usd": 0.4339941742755356,
+  "cal": [
+   1.0000167770596284,
+   1.0001638534238684
+  ],
+  "token_ret": 0.011002992456547567,
+  "in_range_exit": false
+ },
+ "H3|2026-12-28|0x1e897da34d22953c916133d7846665bd7b269d782b8f2dfc5d29c62d31237356": {
+  "hyp": "H3",
+  "day": "2026-12-28",
+  "pool_id": "0x1e897da34d22953c916133d7846665bd7b269d782b8f2dfc5d29c62d31237356",
+  "token": "0x8db244f6bf052571f4e0c6065b700e714092d4b6",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 6.853208090320207,
+  "status": "ok",
+  "net_usd": 6.853208090320207,
+  "vs_hold_usd": 6.853208090320207,
+  "hold_net_usd": 0.0,
+  "fees_usd": 7.715345236660981,
+  "cal": [
+   1.0041388151773467,
+   0.9939374063754272
+  ],
+  "token_ret": -0.04446211938411637,
+  "in_range_exit": true
+ },
+ "H3|2026-12-28|0x387bf619da4d3fb62bb276482693dba1b9b3520f573cabdfe033384a24125982": {
+  "hyp": "H3",
+  "day": "2026-12-28",
+  "pool_id": "0x387bf619da4d3fb62bb276482693dba1b9b3520f573cabdfe033384a24125982",
+  "token": "0x0000000000000000000000000000000000000000",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 0.34504066746200623,
+  "status": "ok",
+  "net_usd": 0.34504066746200623,
+  "vs_hold_usd": 0.34504066746200623,
+  "hold_net_usd": 0.0,
+  "fees_usd": 0.4716169135029258,
+  "cal": [
+   0.9999979107126079,
+   1.0001761716900393
+  ],
+  "token_ret": 0.011173069577276484,
+  "in_range_exit": false
+ },
+ "H3|2026-12-28|0x24107d152f14a76d292123265ae3f3c71f863fc2f4ef7ba49d64e78d28ea379e": {
+  "hyp": "H3",
+  "day": "2026-12-28",
+  "pool_id": "0x24107d152f14a76d292123265ae3f3c71f863fc2f4ef7ba49d64e78d28ea379e",
+  "token": "0x0000000000000000000000000000000000000000",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": 0.21801108600895105,
+  "status": "ok",
+  "net_usd": 0.21801108600895105,
+  "vs_hold_usd": 0.21801108600895105,
+  "hold_net_usd": 0.0,
+  "fees_usd": 0.344458313140317,
+  "cal": [
+   1.0035297734544946,
+   0.9896970612488463
+  ],
+  "token_ret": 0.010822730824471272,
+  "in_range_exit": false
+ },
+ "SLP25|2026-12-26|0x007a13fa152f6dc383cad20a8eaab4e1e2538b606936eae2a424f8aa47d6db31": {
+  "hyp": "SLP25",
+  "day": "2026-12-26",
+  "pool_id": "0x007a13fa152f6dc383cad20a8eaab4e1e2538b606936eae2a424f8aa47d6db31",
+  "token": "COIN",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": -3.4606812601289363,
+  "status": "ok",
+  "net_usd": -3.4606812601289363,
+  "vs_hold_usd": -0.02108942420123583,
+  "fees_usd": 1.5478453341554559,
+  "gas_usd": 0.05,
+  "rebands": 0,
+  "token_ret": -0.040351725362216095
+ },
+ "SLP25|2026-12-26|0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe": {
+  "hyp": "SLP25",
+  "day": "2026-12-26",
+  "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+  "token": "MSTR",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": -1.442798170862389,
+  "status": "ok",
+  "net_usd": -1.442798170862389,
+  "vs_hold_usd": 0.25035573383277665,
+  "fees_usd": 1.188486291576716,
+  "gas_usd": 0.05,
+  "rebands": 0,
+  "token_ret": -0.027619542013249676
+ },
+ "SLP25|2026-12-26|0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907": {
+  "hyp": "SLP25",
+  "day": "2026-12-26",
+  "pool_id": "0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907",
+  "token": "SPY",
+  "evidence_status": "late_exploratory",
+  "net_usd_per_100": -0.7087151943242276,
+  "status": "ok",
+  "net_usd": -0.7087151943242276,
+  "vs_hold_usd": -0.04685497039497477,
+  "fees_usd": 0.12730641734824524,
+  "gas_usd": 0.05,
+  "rebands": 0,
+  "token_ret": -0.01149168536963796
  }
 }
