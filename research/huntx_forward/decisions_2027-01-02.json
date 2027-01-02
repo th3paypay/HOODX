@@ -1,0 +1,54 @@
+{
+ "prev_hash": "034839e2bd2f3e89c25311409baca285caca8f364ad75ba6ecb40a7e2d203b0f",
+ "hash": "f863077e48dc87e4ab45155a10746e83804154f7321c95a10e6cb1fb886579b4",
+ "payload": {
+  "day": "2027-01-02",
+  "decision_block": 151442720,
+  "universe": 1136,
+  "frozen_utc": "2027-01-02T07:01:10.684700+00:00",
+  "evidence_status": "late_exploratory",
+  "rules": "docs/HUNTX-EDGE-PREREGISTRATION-2026-09-30.md A6 (sha256 chain in research/huntx_edge_prereg.sha256)",
+  "H3": [],
+  "H8": [],
+  "SLP25": [
+   {
+    "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
+    "token": "0xec262a75e413fafd0df80480274532c79d42da09",
+    "symbol": "MSTR",
+    "score": 0.009792785885766736
+   },
+   {
+    "pool_id": "0x3bb34a44f1b2b5f32c034c38a53065a521a47b199700fa9bd19d60985ff24bf1",
+    "token": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+    "symbol": "NVDA",
+    "score": 0.005809913800312809
+   },
+   {
+    "pool_id": "0x8517f8071ae5b831b738052f12125e8e3d6c158b78728aa44ce3b25e5104d32e",
+    "token": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+    "symbol": "TSLA",
+    "score": 0.002538545736929191
+   },
+   {
+    "pool_id": "0x1f2ad5a274a776d8e1408292bde1d92d8fa7b6444acf14ad60b9c3e4e5b66420",
+    "token": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
+    "symbol": "USO",
+    "score": 0.0024218166850330314
+   },
+   {
+    "pool_id": "0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907",
+    "token": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+    "symbol": "SPY",
+    "score": 0.0006359707085588419
+   }
+  ],
+  "gate_census": {
+   "G6": 1040,
+   "G7": 898,
+   "PASS": 67,
+   "G3": 38,
+   "G5": 21,
+   "G4": 1
+  }
+ }
+}
